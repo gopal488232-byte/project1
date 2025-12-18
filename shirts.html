@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirts</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <article class="card">
+                    <img style="font-size: large;" src="https://sp.yimg.com/ib/th?id=OPHS.1JO2vLprNRyuoQ474C474&o=5&pid=21.1&w=160&h=105" alt="Veg Momo">
+                    <h3>Shirt </h3>
+                   <p> Available Size:
+            <select >
+                <option >M</option>
+                <option >L</option>
+                <option >Xl</option>
+                <option>XXL</option>
+                 <option>XXXl</option>
+            </select>
+            <br>
+           <p>
+             quentity
+             <input style="width: 50px;" type="number" placeholder="">
+           </p>
+        </p>
+                    <p class="price">Rs.120</p>
+                    <a href="#one"></a>
+                </article>
+                   <div>
+          <section id="order">
+            <h2>Order collection</h2>
+            <form class="order-form">
+                <p>
+                    Customer Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Email:
+                    <input type="email" placeholder="Enter your email" required>
+                </p>
+                <p>
+                    Mobile Number:
+                    <input type="tel" placeholder="Enter mobile number" required>
+                </p>
+               
+                <p>
+                    Quantity:
+                    <input type="number" min="1" placeholder="Enter quantity" required>
+                </p>
+               <p>
+    Payment Method:
+    <label><input type="radio" name="payment" value="card" required>Card</label>
+    <label><input type="radio" name="payment" value="upi">UPI</label>
+    <label><input type="radio" name="payment" value="cash">Cash</label>
+</p>
+
+<p>
+   
+</p>
+
+                <p>
+                    Delivery Address:
+                    <textarea placeholder="Enter delivery address" required></textarea>
+                </p>
+                <p>
+                    Feedback / Instructions:
+                    <textarea placeholder="Additional instructions"></textarea>
+                </p>
+                <p>
+                    <button class="btn primary" onclick="placeOrder()">Place Order</button>
+                    <button type="reset" class="btn secondary">Cancel</button>
+                </p>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
